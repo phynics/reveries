@@ -1,5 +1,9 @@
 # Reveries
 
+> **Archived: unsuccessful experiment.** Reveries did not work out and is no longer developed or
+> used. The repository is kept read-only for reference. The text below describes the project as it
+> was when work stopped.
+
 [![CI](https://github.com/phynics/reveries/actions/workflows/ci.yml/badge.svg)](https://github.com/phynics/reveries/actions/workflows/ci.yml)
 
 Reveries preserves the causal engineering record that source control usually loses. It stores
